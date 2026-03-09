@@ -1,0 +1,58 @@
+version: '3.8'
+services:
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./frontend:/app
+      - /app/node_modules
+    depends_on:
+      - backend
+      - searchengine
+    command: ["npm", "run", "dev"]
+  backend:
+    build: ./backend
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./backend:/app
+    depends_on:
+      - postgres
+      - redis
+    environment:
+      - FLASK_ENV=development
+      - DATABASE_URL=postgresql://user:password@postgres:5432/comiq_db
+      - REDIS_URL=redis://redis:6379/0
+  searchengine:
+    build: ./searchengine
+    ports:
+      - "5001:5001"
+    volumes:
+      - ./searchengine:/app
+    depends_on:
+      - postgres
+      - redis
+    environment:
+      - FLASK_ENV=development
+      - DATABASE_URL=postgresql://user:password@postgres:5432/comiq_db
+      - REDIS_URL=redis://redis:6379/0
+  postgres:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: rbmsoft
+      POSTGRES_PASSWORD: 
+      POSTGRES_DB: ai_
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+  redis:
+    image: redis:7
+    volumes:
+      - redis_data:/data
+    ports:
+      - "6379:6379"
+volumes:
+  postgres_data:
+  redis_data:

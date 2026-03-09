@@ -1,0 +1,1 @@
+export { default as component } from "../../../../src/routes/cms/store-frontiq/composeriq/+page.svelte";
