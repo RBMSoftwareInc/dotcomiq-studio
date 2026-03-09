@@ -1,0 +1,66 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Clothing",
+      "description": "Apparel and accessories"
+    },
+    {
+      "id": 2,
+      "name": "Footwear",
+      "description": "Shoes and sneakers"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "category_id": 1,
+      "name": "Cotton T-Shirt",
+      "description": "Soft cotton t-shirt for everyday wear",
+      "rating": 4.0,
+      "popularity": 50
+    },
+    {
+      "id": 2,
+      "category_id": 2,
+      "name": "Blue Sneakers",
+      "description": "Comfortable sneakers for casual wear and running",
+      "rating": 4.5,
+      "popularity": 100
+    }
+  ],
+  "skus": [
+    {
+      "id": 1,
+      "product_id": 1,
+      "sku_code": "TSHIRT-RED-XXL",
+      "price": 19.99,
+      "stock": 10,
+      "attributes": {"size": "XXL", "color": "Red"}
+    },
+    {
+      "id": 2,
+      "product_id": 1,
+      "sku_code": "TSHIRT-BLUE-M",
+      "price": 18.99,
+      "stock": 15,
+      "attributes": {"size": "M", "color": "Blue"}
+    },
+    {
+      "id": 3,
+      "product_id": 2,
+      "sku_code": "SNEAKER-BLUE-10",
+      "price": 49.99,
+      "stock": 8,
+      "attributes": {"size": "10", "color": "Blue"}
+    },
+    {
+      "id": 4,
+      "product_id": 2,
+      "sku_code": "SNEAKER-BLACK-9",
+      "price": 49.99,
+      "stock": 5,
+      "attributes": {"size": "9", "color": "Black"}
+    }
+  ]
+}

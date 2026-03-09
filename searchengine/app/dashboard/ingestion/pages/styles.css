@@ -1,0 +1,78 @@
+html, body {
+    font-family: 'Inter', sans-serif;
+    background: #f5f7fa;
+    color: #1e293b;
+}
+.container {
+    padding: 24px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    margin: 16px;
+}
+.toolbox {
+    width: 15%;
+    padding: 12px;
+    border-right: 1px solid #e2e8f0;
+}
+.toolbox-item {
+    padding: 8px;
+    background: #f1f5f9;
+    border-radius: 6px;
+    margin-bottom: 8px;
+    cursor: pointer;
+    text-align: center;
+    transition: background 0.2s ease;
+}
+.toolbox-item:hover {
+    background: #e2e8f0;
+}
+.canvas {
+    width: 55%;
+    padding: 16px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background: #fafafa;
+}
+.details-panel {
+    width: 30%;
+    padding: 16px;
+    border-left: 1px solid #e2e8f0;
+}
+.tabs {
+    margin-bottom: 16px;
+}
+.timeline-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+}
+.timeline-table th, .timeline-table td {
+    padding: 8px;
+    border: 1px solid #e2e8f0;
+    text-align: left;
+}
+.timeline-table th {
+    background: #1e293b;
+    color: #ffffff;
+}
+.timeline-table td {
+    background: #ffffff;
+    color: #1e293b;
+}
+.status-indicator {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 6px;
+}
+.status-success {
+    background-color: #22c55e;
+}
+.status-failure {
+    background-color: #ef4444;
+}
+.status-running {
+    background-color: #facc15;
+}

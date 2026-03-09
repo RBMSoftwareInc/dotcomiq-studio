@@ -1,0 +1,15 @@
+Flask
+faiss-cpu
+sentence-transformers
+elasticsearch
+algoliasearch
+flasgger
+faiss-cpu
+whisper
+ffmpeg-python
+redis
+blinker
+pandas
+lightgbm
+streamlit
+graphviz 
